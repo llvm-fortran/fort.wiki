@@ -15,6 +15,7 @@ Fort tries to stick as close to LLVM style as possible:
 - Modern C++
 - LLVM integration is done the same way as it is done in Clang
 - Stick to [LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html)
+- Provide [[Tooling]] API
 
 [gsoc]: http://flang-gsoc.blogspot.com/
 [old]: https://github.com/llvm-flang
