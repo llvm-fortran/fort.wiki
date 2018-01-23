@@ -11,6 +11,10 @@ The ideas listed here came from our community, feel free to propose your own.
 
 - Implement [compiler driver][dr]
 
+## Debug information support
+
+Use LLVM IR Metadata to emit debug information.
+
 ## Proposing your own project
 
 Please open an issue describing your proposal. Check our [proposed enhancement list][es] for some of the potential ideas. Feel free to post comment on any of those if you have questions.
