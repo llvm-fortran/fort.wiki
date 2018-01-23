@@ -1,0 +1,20 @@
+The ideas listed here came from our community, feel free to propose your own.
+
+## Tooling
+
+- Develop [Tooling API](Tooling). Define a C and C++ interfaces to
+  - embed the compiler in third-party applications
+  - write plugins
+- Write a static processing tool for Fortran (requires some of the tooling API)
+
+## Compiler driver
+
+- Implement [compiler driver][dr]
+
+## Proposing your own project
+
+Please open an issue describing your proposal. Check our [proposed enhancement list][es] for some of the potential ideas. Feel free to post comment on any of those if you have questions.
+
+[is]: https://github.com/llvm-fortran/fort/issues
+[es]: https://github.com/llvm-fortran/fort/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement
+[dr]: https://github.com/llvm-fortran/fort/issues/4
