@@ -15,6 +15,13 @@ The ideas listed here came from our community, feel free to propose your own.
 
 Use LLVM IR Metadata to emit debug information.
 
+## Polyhedral optimizations
+
+Add support for polyhedral loop optimizations. This would include:
+
+- Providing support for [LLVM Polly][polly] optimization passes
+- Analyzing optimized code and potentially tweaking optimization passes
+
 ## Proposing your own project
 
 Please open an issue describing your proposal. Check our [proposed enhancement list][es] for some of the potential ideas. Feel free to post comment on any of those if you have questions.
@@ -22,3 +29,4 @@ Please open an issue describing your proposal. Check our [proposed enhancement l
 [is]: https://github.com/llvm-fortran/fort/issues
 [es]: https://github.com/llvm-fortran/fort/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement
 [dr]: https://github.com/llvm-fortran/fort/issues/4
+[polly]: http://polly.llvm.org
